@@ -23,7 +23,8 @@ $format="";
 $option="";
 
 if(isset($_GET["t"])) $table = $_GET["t"];
-if(isset($_GET["c"])) $columns = $_GET["c"];
+//~ if(isset($_GET["c"])) $columns = $_GET["c"];
+if(isset($_GET["c"])) $columns = str_replace("-", ",", $_GET["c"]);
 if(isset($_GET["o"])) $order = $_GET["o"];
 if(isset($_GET["s"])) $sort = $_GET["s"];
 if(isset($_GET["l"])) $limit = $_GET["l"];

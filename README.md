@@ -1,4 +1,12 @@
-# Automatic API REST (Beta) -
+# ATTRIBUTION
+
+This is an update of now likely abandoned "Automatic Api Rest" by Alejandro Esquiva Rodríguez (https://github.com/GeekyTheory/Automatic-API-REST) adjusted to work with **php 8.3**, most changes made so, that the original code is only commented out, Gemini used in the process. It works for me on localhost (Apache + MySQL). Just in case someone bumps into the same issues. 
+
+The original Readme and whatnot follows:
+
+<hr>
+
+## Automatic API REST (Beta)
 
 [Automatic API REST](http://automaticapirest.info/) is an Open Source Tool to create a full REST API  of your Data Base in seconds. AAR uses the native functions of MySQL to abstract your data base and provide the information in different formats (JSON available). Automatic API REST let you to build a JSON and XML tree of your Data Base. You can choose which tables are public and which are private to keep your secret information secure.
 
@@ -20,7 +28,7 @@ Visit [Automatic API REST](http://automaticapirest.info/) to view our demo.
 
 ## Dependencies
 
-* PHP5
+* <del>PHP5</del> PHP 8.3
 * MySQL
 * Apache or Nginx
 

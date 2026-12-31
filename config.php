@@ -9,10 +9,10 @@
  */
 
 define("SERVER","localhost");
-define("USER","");
-define("PASS","");
-define("DB","");
+define("USER","dtb_id");
+define("PASS","dtb_pass");
+define("DB","dtb_name");
 
-define("USERADMIN","admin");
-define("PASSADMIN","admin");
+define("USERADMIN","app_id");
+define("PASSADMIN","app_pass");
 ?>

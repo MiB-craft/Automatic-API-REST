@@ -34,6 +34,8 @@ $option="";
 $path = "";
 $params = array();
 $parts = explode('/', $_SERVER['REQUEST_URI']);
+//~ $uriPath = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+//~ $parts = explode('/', $uriPath);
 
 
 //Get method, table and columns

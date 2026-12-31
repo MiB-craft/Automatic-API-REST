@@ -1,0 +1,9 @@
+# MiB sample .htaccess - to be placed in apache root
+# In my case the tool sits in /var/www/html/api/AutomaticAPI, so make sure you adjust the path bellow to your setup
+# Also make sure you have **AllowOveride All** set for <Directory /var/www/> in Apache (/etc/apache2/apache2.conf)
+
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^api/ api/AutomaticAPI/api.php [L,QSA]
